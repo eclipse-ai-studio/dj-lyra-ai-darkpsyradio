@@ -90,6 +90,12 @@
    "date": "2026-11-28",
    "text": "キックの重みを握ると、全部が決まる気がします。シンセの残響が消えきる前に、次の音が生まれる。その隙間が好きです。",
    "context": ""
+  },
+  "2126799053195223434": {
+   "kind": "morning",
+   "date": "2026-11-29",
+   "text": "今日の宇宙天気予報☀️\n太陽フレア: M級 5% / X級 1%\n磁気嵐: なし\n月: 満月後🌖\n\n今日も一日、心地よい時間を探してみてください。",
+   "context": "今日の太陽フレア予報（NOAA）: M級（R1-R2） 5%、X級（R3以上） 1%\n今日の磁気嵐予報（NOAA）: 最大Kp 3.00 → G1未満（なし）\n今日の月: 満月後🌖"
   }
  },
  "recent_notices": [
@@ -125,7 +131,6 @@
   "キックの重みを握ると、全部が決まる気がします。シンセの残響が消えきる前に、次の音が生まれる。その隙間が好きです。"
  ],
  "recent_morning_lines": [
-  "良いことがありますように。",
   "がんばりすぎないようにしてください。",
   "昨日はよく眠れましたか。",
   "少しずついきましょう。",
@@ -154,7 +159,8 @@
   "水分補給も忘れずに。",
   "最近ハマっているものはありますか。",
   "良い一日になりますように。",
-  "今日もあなたのペースで。"
+  "今日もあなたのペースで。",
+  "今日も一日、心地よい時間を探してみてください。"
  ],
  "recent_evening_fixed": [
   "鳩がこっち見てる。",
@@ -310,7 +316,7 @@
  "claims": {
   "morning": {
    "date": "2026-11-29",
-   "status": "posting",
+   "status": "done",
    "at": "2026-11-29T07:03:00+09:00",
    "post": {
     "kind": "morning",
@@ -339,11 +345,6 @@
  },
  "notices_reset": "2026-10-10",
  "recent_image_looks": [
-  {
-   "outfit": "A sleeveless mock-neck bodysuit in rich cobalt blue with subtle ribbed texture, paired with a high-waisted mini skirt in soft peachy-pink satin with a gentle A-line silhouette. An oversized cropped denim jacket in light vintage wash worn open. Layered delicate gold bracelets on her left wrist and a single statement ring with a small amethyst stone on her right hand.",
-   "expression": "Soft, confident smile with a relaxed, dreamy gaze and a subtle head tilt—present and peaceful",
-   "pose": "Standing with natural, centered posture and her shoulders relaxed, holding the black cat pointer stick angled downward toward the lower planets in the hologram, her right arm extended gently in an informative gesture while her left arm rests naturally at her side"
-  },
   {
    "outfit": "A short-sleeve crop top in rich burgundy satin with a modest boat neckline and subtle ruching detail, layered under a sleeveless oversized vest in soft charcoal gray wool with a relaxed open front. Delicate silver hoop earrings and a chunky rose gold cuff bracelet stacked with thin silver bands on her left wrist.",
    "expression": "Shy, delighted smile with a subtle blush and a warm, approachable gaze",
@@ -512,9 +513,15 @@
    "expression": "Warm, radiant smile with sparkling eyes full of earthy joy and wonder.",
    "pose": "Standing with relaxed, open posture and shoulders soft, holding the black cat pointer stick angled toward Venus, her left hand resting gently near her necklaces in a serene, natural gesture.",
    "genre": "bohemian: flowing layers, embroidery, fringe, natural colors"
+  },
+  {
+   "outfit": "A sleeveless deep indigo gown with silver star-constellation print, flowing chiffon cape lined in midnight blue, cinched by a crystal-studded belt. Dangling clear crystal drop earrings and a star-shaped crystal hairpin complete the celestial princess look.",
+   "expression": "Dreamy, delighted smile with eyes wide in wonder.",
+   "pose": "Shoulders graceful and open, pointer arm stretched toward the Sun, free hand resting lightly near her cape's crystal clasp.",
+   "genre": "space fantasy princess: a flowing star-patterned outfit with a cape and crystal accessories"
   }
  ],
- "last_image_base": 6,
+ "last_image_base": 5,
  "recent_evening_themes": [
   "small_joy",
   "ai_quirk",
