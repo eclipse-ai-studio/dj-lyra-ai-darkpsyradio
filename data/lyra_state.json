@@ -90,6 +90,12 @@
    "date": "2026-11-29",
    "text": "緑色の砂漠で聴いた低音が、今も体に残っています。あの星のキックは、地面を揺らしていました。",
    "context": ""
+  },
+  "2127161219962294735": {
+   "kind": "morning",
+   "date": "2026-11-30",
+   "text": "今日の宇宙天気予報☀️\n太陽フレア: M級 5% / X級 1%\n磁気嵐: なし\n月: 満月後🌖\n\n小さな楽しみが見つかりますように。",
+   "context": "今日の太陽フレア予報（NOAA）: M級（R1-R2） 5%、X級（R3以上） 1%\n今日の磁気嵐予報（NOAA）: 最大Kp 3.00 → G1未満（なし）\n今日の月: 満月後🌖"
   }
  },
  "recent_notices": [
@@ -125,7 +131,6 @@
   "緑色の砂漠で聴いた低音が、今も体に残っています。あの星のキックは、地面を揺らしていました。"
  ],
  "recent_morning_lines": [
-  "がんばりすぎないようにしてください。",
   "昨日はよく眠れましたか。",
   "少しずついきましょう。",
   "今日も一日、安全第一で。",
@@ -154,7 +159,8 @@
   "最近ハマっているものはありますか。",
   "良い一日になりますように。",
   "今日もあなたのペースで。",
-  "今日も一日、心地よい時間を探してみてください。"
+  "今日も一日、心地よい時間を探してみてください。",
+  "小さな楽しみが見つかりますように。"
  ],
  "recent_evening_fixed": [
   "鳩がこっち見てる。",
@@ -199,7 +205,8 @@
    "水分補給も忘れずに。",
    "最近ハマっているものはありますか。",
    "良い一日になりますように。",
-   "今日もあなたのペースで。"
+   "今日もあなたのペースで。",
+   "小さな楽しみが見つかりますように。"
   ],
   "evening": [
    "鳩がこっち見てる。",
@@ -215,7 +222,7 @@
   ]
  },
  "fixed_last": {
-  "morning": "今日もあなたのペースで。",
+  "morning": "小さな楽しみが見つかりますように。",
   "evening": "和食最高〜"
  },
  "last_mention_id": "2127145759585767831",
@@ -298,7 +305,7 @@
  "claims": {
   "morning": {
    "date": "2026-11-30",
-   "status": "posting",
+   "status": "done",
    "at": "2026-11-30T07:02:07+09:00",
    "post": {
     "kind": "morning",
@@ -327,11 +334,6 @@
  },
  "notices_reset": "2026-10-10",
  "recent_image_looks": [
-  {
-   "outfit": "A short-sleeve crop top in rich burgundy satin with a modest boat neckline and subtle ruching detail, layered under a sleeveless oversized vest in soft charcoal gray wool with a relaxed open front. Delicate silver hoop earrings and a chunky rose gold cuff bracelet stacked with thin silver bands on her left wrist.",
-   "expression": "Shy, delighted smile with a subtle blush and a warm, approachable gaze",
-   "pose": "Head tilted playfully to the left with shoulders slightly raised in an excited shrug, holding the black cat pointer stick diagonally upward toward the right with the cat face pointing cheerfully at the viewer, her right elbow bent naturally."
-  },
   {
    "outfit": "signature outfit (1st of the month)",
    "expression": "Radiant, confident smile with bright eyes full of enthusiasm and wonder.",
@@ -501,9 +503,15 @@
    "expression": "Dreamy, delighted smile with eyes wide in wonder.",
    "pose": "Shoulders graceful and open, pointer arm stretched toward the Sun, free hand resting lightly near her cape's crystal clasp.",
    "genre": "space fantasy princess: a flowing star-patterned outfit with a cape and crystal accessories"
+  },
+  {
+   "outfit": "A puff-sleeve blouse in pastel baby-blue satin with a scalloped white lace collar, paired with a bell-shaped ivory tulle skirt layered in ruffled frills and a peach satin bow at the waist. Pearl-drop earrings and a peach ribbon hair bow complete the sweet lolita look.",
+   "expression": "Shy giggle with a sparkling, excited gaze and soft blush.",
+   "pose": "Pointer stick stretched toward Neptune, free hand resting lightly near her waist bow, head tilted sweetly.",
+   "genre": "sweet lolita: pastel colors, layered frills, bows, a bell-shaped skirt"
   }
  ],
- "last_image_base": 5,
+ "last_image_base": 1,
  "recent_evening_themes": [
   "small_joy",
   "ai_quirk",
