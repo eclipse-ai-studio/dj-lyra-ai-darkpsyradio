@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>CLUB SPACIA | DJ Lyra Ai - Darkpsy Radio</title>
+<meta name="description" content="CLUB SPACIA, the nightclub aboard the Eclipse.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="club/club.css">
+</head>
+<body>
+
+<div id="stage">
+  <!-- background (two layers on the floor: the picture and a bright copy that flashes on the kicks) -->
+  <div id="bg"><img id="bgImg" alt=""><img id="bgGlow" alt="" aria-hidden="true"></div>
+  <div id="charWrap"><img id="charImg" alt=""></div>
+  <div id="itemWrap"><img id="itemImg" alt=""><button id="itemBtn" class="btn"></button></div>
+
+  <!-- dialogue window -->
+  <div id="dialog" hidden>
+    <div id="speaker" hidden></div>
+    <div id="text"></div>
+    <div id="nameForm" hidden>
+      <input id="nameInput" type="text" maxlength="30" autocomplete="off" spellcheck="false">
+      <button id="nameSubmit" class="btn" disabled></button>
+      <p id="nameNote"></p>
+    </div>
+    <div id="choices"></div>
+  </div>
+
+  <!-- floor: notices, back button and the player -->
+  <div id="floorUi" hidden>
+    <div id="floorNotice" hidden></div>
+    <button id="retryBtn" class="btn" hidden></button>
+    <button id="backToBar" class="btn big" hidden></button>
+    <audio id="mixPlayer" controls preload="auto"></audio>
+  </div>
+
+  <!-- centre panels -->
+  <div id="confirmDeck" class="panel" hidden>
+    <p id="confirmText"></p>
+    <div class="row"><button id="confirmYes" class="btn"></button><button id="confirmNo" class="btn"></button></div>
+  </div>
+
+  <div id="ending" hidden>
+    <p id="endLine1"></p>
+    <p id="endLine2"></p>
+    <button id="endDeck" class="btn"></button>
+  </div>
+
+  <!-- entrance menu: sound and language -->
+  <div id="menu" hidden>
+    <img id="alien" src="club/img/Menu_Alien.webp" alt="" width="640" height="640">
+    <div class="menu-block">
+      <p>サウンドを許可してください<br><span class="en">Please allow sound</span></p>
+      <p class="small">（サウンドのオンオフはいつでも切り替え可能です）<br><span class="en">(You can switch sound on or off at any time.)</span></p>
+      <div class="row" id="soundPick">
+        <button class="btn pick" data-sound="1">Sound ON</button>
+        <button class="btn pick" data-sound="0">Sound OFF</button>
+      </div>
+    </div>
+    <div class="menu-block">
+      <p>言語を選択してください<br><span class="en">Please select a language</span></p>
+      <div class="row" id="langPick">
+        <button class="btn pick" data-lang="ja">日本語</button>
+        <button class="btn pick" data-lang="en">ENGLISH</button>
+      </div>
+    </div>
+    <button id="enterBtn" class="btn big" disabled>ENTER CLUB SPACIA</button>
+  </div>
+
+  <!-- top corners -->
+  <button id="deckBtn" class="corner left" hidden></button>
+  <button id="soundBtn" class="corner right" hidden></button>
+
+  <!-- after a reload: one tap so the browser lets the sound start again -->
+  <div id="resume" hidden><button id="resumeBtn" class="btn big"></button></div>
+</div>
+
+<script src="club/club.js"></script>
+
+<!-- GoatCounter tracking -->
+<script data-goatcounter="https://dj-lyra-ai-darkpsyradio.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
