@@ -1,0 +1,33 @@
+name: CLUB SPACIA Kicks
+on:
+  workflow_dispatch:  # manual: (re)make the kick timings for the current mixes (e.g. the first time)
+jobs:
+  kicks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout this repo
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: Install dependencies
+        run: pip install numpy scipy requests
+      - name: Make the kick files
+        run: python scripts/compute_kicks.py
+      - name: Commit
+        run: |
+          git config user.name "dj-lyra-ai-bot"
+          git config user.email "actions@github.com"
+          git add -A docs/kicks
+          git diff --staged --quiet && exit 0
+          git commit -m "CLUB SPACIA kick timings"
+          for i in 1 2 3 4 5; do
+            git pull --rebase --autostash && git push && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep $((i * 10))
+          done
+          exit 1
