@@ -906,75 +906,6 @@ function findKick(ms) {
   return lo;
 }
 
-// ---------- glitch on the kicks ----------
-// A canvas over the floor picture, shown only for a split second after a kick:
-// most kicks = a quick red/blue split, every 8th kick = horizontal slices torn sideways.
-const Glitch = {
-  cv: null, ctx: null, base: null, ch: null, src: '', w: 0, h: 0, until: 0, start: 0, kind: 'rgb', count: 0,
-  init() {
-    if (this.cv) return;
-    this.cv = document.createElement('canvas');
-    this.cv.id = 'glitch';
-    $('bg').appendChild(this.cv);
-    this.ctx = this.cv.getContext('2d');
-    window.addEventListener('resize', () => { this.src = ''; });
-  },
-  // draw the picture the same way the page shows it (cover, centred) and split it into colour channels
-  prepare(img) {
-    if (!img.complete || !img.naturalWidth) return false;
-    const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
-    const w = Math.round(innerWidth * dpr), h = Math.round(innerHeight * dpr);
-    if (this.src === img.src && this.w === w && this.h === h) return true;
-    this.w = w; this.h = h; this.src = img.src;
-    this.cv.width = w; this.cv.height = h;
-    const s = Math.max(w / img.naturalWidth, h / img.naturalHeight);
-    const dw = img.naturalWidth * s, dh = img.naturalHeight * s;
-    const base = document.createElement('canvas'); base.width = w; base.height = h;
-    const bx = base.getContext('2d');
-    bx.drawImage(img, (w - dw) / 2, (h - dh) / 2, dw, dh);
-    this.base = base;
-    const full = bx.getImageData(0, 0, w, h);
-    this.ch = [0, 1, 2].map((c) => {
-      const d = new ImageData(new Uint8ClampedArray(full.data), w, h);
-      const a = d.data;
-      for (let i = 0; i < a.length; i += 4) { for (let k = 0; k < 3; k++) if (k !== c) a[i + k] = 0; }
-      const cc = document.createElement('canvas'); cc.width = w; cc.height = h;
-      cc.getContext('2d').putImageData(d, 0, 0);
-      return cc;
-    });
-    return true;
-  },
-  hit(now, light) {
-    this.count++;
-    this.kind = (!light && this.count % 8 === 0) ? 'slice' : 'rgb';
-    this.start = now;
-    this.until = now + (this.kind === 'slice' ? 170 : 110);
-    this.light = !!light;
-  },
-  frame(now) {
-    if (now >= this.until || !this.ch) { if (this.cv && this.cv.style.opacity !== '0') this.cv.style.opacity = '0'; return; }
-    const t = (now - this.start) / (this.until - this.start), amp = 1 - t;
-    const k = this.w / 1000;  // scale offsets with the screen
-    const c = this.ctx, [R, G, B] = this.ch;
-    const dx = Math.round(amp * (this.kind === 'slice' ? 5 : 8) * k * (this.light ? 0.5 : 1));
-    c.globalCompositeOperation = 'source-over';
-    c.clearRect(0, 0, this.w, this.h);
-    c.drawImage(G, 0, 0);
-    c.globalCompositeOperation = 'lighter';
-    c.drawImage(R, dx, 0);
-    c.drawImage(B, -dx, 0);
-    c.globalCompositeOperation = 'source-over';
-    if (this.kind === 'slice') {
-      for (let i = 0; i < 7; i++) {
-        const y = Math.random() * this.h, hh = (6 + Math.random() * 50) * k;
-        const off = (Math.random() < 0.5 ? -1 : 1) * (20 + Math.random() * 70) * k * amp;
-        c.drawImage(this.base, 0, y, this.w, hh, off, y, this.w, hh);
-      }
-    }
-    this.cv.style.opacity = '1';
-  },
-};
-
 function startVisualizer() {
   stopVisualizer();
   // the light flashes: the same gentle level on every floor picture
@@ -983,8 +914,6 @@ function startVisualizer() {
   bgGlow.classList.toggle('shift-right', false);
   bgGlow.style.opacity = 0;
   bgGlow.style.display = 'block';
-  if (!reduceMotion) Glitch.init();
-  let lastBeat = -1;
   lastT = performance.now();
   const loop = (now) => {
     const dt = (now - lastT) / 1000; lastT = now;
@@ -994,28 +923,22 @@ function startVisualizer() {
       if (kicks) {
         let hit = false;
         while (kickIdx < kicks.length && kicks[kickIdx] <= ms + 15) { if (ms - kicks[kickIdx] < 120) hit = true; kickIdx++; }
-        if (hit) { envelope = 1; if (!reduceMotion) Glitch.hit(now, false); }
+        if (hit) envelope = 1;
       } else {
-        // no kick data for this mix: a light steady pulse and a light glitch instead
+        // no kick data for this mix: a light steady pulse instead
         const beat = 60 / FALLBACK_BPM;
         const ph = (mp.currentTime % beat) / beat;
         envelope = Math.max(envelope, 0.35 * Math.exp(-ph * 6));
-        const bi = Math.floor(mp.currentTime / beat);
-        if (bi !== lastBeat) { lastBeat = bi; if (!reduceMotion) Glitch.hit(now, true); }
       }
     }
     if (bgGlow.src !== bgImg.src && bgImg.src) bgGlow.src = bgImg.src;
     bgGlow.style.opacity = (envelope * glowMax).toFixed(3);
-    if (!reduceMotion && Glitch.cv) {
-      if (Glitch.prepare(bgImg)) Glitch.frame(now);
-    }
     vizRaf = requestAnimationFrame(loop);
   };
   vizRaf = requestAnimationFrame(loop);
 }
 function stopVisualizer() {
   cancelAnimationFrame(vizRaf);
-  if (Glitch.cv) { Glitch.cv.style.opacity = '0'; Glitch.until = 0; }
   bgGlow.style.opacity = 0;
   bgGlow.style.display = 'none';
   bgImg.style.transform = '';
