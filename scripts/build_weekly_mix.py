@@ -43,10 +43,10 @@ from pydub.silence import detect_leading_silence, detect_silence
 
 # ---- Fixed project settings ----
 DARKPSY_PROMPT = (
-    "darkpsy, underground darkpsy label style, instrumental, 148 bpm, "
-    "rolling bassline, fast driving kick, squelchy FM synth leads, "
-    "organic atmospheric textures, psychedelic soundscapes, "
-    "mysterious alien sound effects, hypnotic, nocturnal, aggressive, fast-paced"
+    "darkpsy, pure dark underground darkpsy, instrumental, 148 bpm, "
+    "rolling gritty bassline, hard relentless kick, sinister squelchy FM leads, "
+    "cold metallic textures, menacing screeching effects, deep black night, "
+    "horror atmosphere, twisted, hypnotic, aggressive, fast-paced"
 )
 MODEL_ID = "mureka_v9"  # Mureka V9 (back from V9.5 on 2026-10-12 to save credits). 12 credits/track on the Basic plan (V9.5 = 20)
 
