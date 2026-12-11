@@ -145,7 +145,7 @@ const $ = (id) => document.getElementById(id);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 function jstNow() { return new Date(Date.now() + 9 * 3600 * 1000); }  // read with getUTC*()
 function jstToday() { return jstNow().toISOString().slice(0, 10); }
-function isOpenNow() { const d = jstNow(); return d.getUTCDay() === 6 && d.getUTCHours() === 3; }  // Saturday 3 AM JST
+function isOpenNow() { const d = jstNow(); const h = d.getUTCHours(); return d.getUTCDay() === 6 && (h === 3 || h === 4); }  // Saturday 3:00-4:59 AM JST
 function fmtDate(iso) {
   const [y, m, d] = iso.split('-').map(Number);
   if (S.lang === 'en') {

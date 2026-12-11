@@ -66,7 +66,8 @@ jobs:
           X_ACCESS_TOKEN_SECRET: ${{ secrets.X_ACCESS_TOKEN_SECRET }}
         run: |
           MSG="📡 This week's transmission is live. Have a beautiful weekend.
-          The archive is always open - come find us anytime. 🛸✨
+          🛸 CLUB SPACIA is open 3:00-5:00 AM JST.
+          The archive is always open - come find us anytime. ✨
           https://eclipse-ai-studio.github.io/dj-lyra-ai-darkpsyradio/
           #DarkpsyRadio #AIDJ #Psytrance"
           # up to 3 tries, 1 minute apart. If X says "duplicate", an earlier try did go out: that counts as done.
