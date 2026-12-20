@@ -90,6 +90,12 @@
    "date": "2026-12-20",
    "text": "銀河の奥底に、小さな光を見つけました。ずっと消えずにいる、誰かの星みたいです。",
    "context": ""
+  },
+  "2134771419728793673": {
+   "kind": "morning",
+   "date": "2026-12-21",
+   "text": "今日の宇宙天気予報☀️\n太陽フレア: M級 1% / X級 1%\n磁気嵐: G1\n月: 満月前🌔\n\nおはようございます。",
+   "context": "今日の太陽フレア予報（NOAA）: M級（R1-R2） 1%、X級（R3以上） 1%\n今日の磁気嵐予報（NOAA）: 最大Kp 4.67 → G1\n今日の月: 満月前🌔"
   }
  },
  "recent_notices": [
@@ -125,7 +131,6 @@
   "銀河の奥底に、小さな光を見つけました。ずっと消えずにいる、誰かの星みたいです。"
  ],
  "recent_morning_lines": [
-  "今日も一日、心に余裕をもっていきましょう。",
   "今日も良い音楽と一緒に。",
   "今日も一日、心がときめく瞬間を探してみてください。",
   "今日も一日、ゆたかに。",
@@ -154,7 +159,8 @@
   "今日も一日、素敵な瞬間に気づいてください。",
   "今日も一日、深呼吸からはじめましょう。",
   "今日も一日、大切なものを大事にしていってください。",
-  "今日も一日、笑顔でいきましょう。"
+  "今日も一日、笑顔でいきましょう。",
+  "おはようございます。"
  ],
  "recent_evening_fixed": [
   "鳩がこっち見てる。",
@@ -209,7 +215,8 @@
    "今日も一日、のんびりいきましょう。",
    "今朝は何を飲みましたか。",
    "今日の気分はどうですか。",
-   "今日も一日、笑顔でいきましょう。"
+   "今日も一日、笑顔でいきましょう。",
+   "おはようございます。"
   ],
   "evening": [
    "鳩がこっち見てる。",
@@ -228,7 +235,7 @@
   ]
  },
  "fixed_last": {
-  "morning": "今日も一日、笑顔でいきましょう。",
+  "morning": "おはようございます。",
   "evening": "いくら丼食べたい。"
  },
  "last_mention_id": "2134752849162621245",
@@ -367,7 +374,7 @@
  "claims": {
   "morning": {
    "date": "2026-12-21",
-   "status": "posting",
+   "status": "done",
    "at": "2026-12-21T07:02:20+09:00",
    "post": {
     "kind": "morning",
@@ -396,12 +403,6 @@
  },
  "notices_reset": "2026-10-10",
  "recent_image_looks": [
-  {
-   "outfit": "A black lace long-sleeve blouse with a high modest collar, under a deep wine-velvet corset-style vest with silver studded trim, paired with a slim black satin mini skirt edged in silver chain. Dangling silver spider-web earrings complete the gothic look.",
-   "expression": "Confident, dreamy smile with a soft mysterious gleam in her eyes",
-   "pose": "Shoulders turned toward the hologram, pointer arm stretched toward the Sun, free hand resting near her chin.",
-   "genre": "gothic: dark lace, corset-style vest over a blouse, velvet, silver details"
-  },
   {
    "outfit": "Sleeveless band-style tee in charcoal gray, layered under a cropped black leather jacket with silver stud detailing and ripped panels at the sides. High-waisted mini skirt in deep burgundy denim with strategic rips. Stacked silver rings on both hands.",
    "expression": "Cool, confident smirk with a playful glint in her eyes.",
@@ -574,9 +575,15 @@
    "expression": "Soft, dreamy smile with gentle eyes full of peaceful contentment.",
    "pose": "Shoulders relaxed and soft, pointer arm stretched toward Venus, free hand resting gently near her sweater, head tilted sweetly.",
    "genre": "yuru-fuwa: soft, fluffy, relaxed girly fashion in pastel colors, oversized knit, gentle layers"
+  },
+  {
+   "outfit": "Cropped black leather jacket with silver chain-link trim over a sleeveless charcoal band-tee-style top with modest crew neckline. High-waisted mini skirt in bold red and black plaid wool. Chunky silver chain bracelet and black studded wrist cuff.",
+   "expression": "Playful smirk with a confident sparkle and mischievous gleam.",
+   "pose": "Shoulders squared toward the hologram, pointer arm extended toward Mars with cat face visible, free hand resting coolly near her waist chain.",
+   "genre": "punk rock: plaid, studs, a leather jacket, chains, band-tee style (no text)"
   }
  ],
- "last_image_base": 1,
+ "last_image_base": 2,
  "recent_evening_themes": [
   "planet_rave",
   "party_memory",
