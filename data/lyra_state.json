@@ -90,6 +90,12 @@
    "date": "2026-12-22",
    "text": "次のDJのキックを、どうつなぐか考えています。今ある曲と曲の間に、新しい音を挿してみたら、流れが変わりました。",
    "context": ""
+  },
+  "2135496032347648399": {
+   "kind": "morning",
+   "date": "2026-12-23",
+   "text": "今日の宇宙天気予報☀️\n太陽フレア: M級 1% / X級 1%\n磁気嵐: なし\n月: 満月前🌔\n\n今日も一日、あなたらしくいきましょう。",
+   "context": "今日の太陽フレア予報（NOAA）: M級（R1-R2） 1%、X級（R3以上） 1%\n今日の磁気嵐予報（NOAA）: 最大Kp 3.67 → G1未満（なし）\n今日の月: 満月前🌔"
   }
  },
  "recent_notices": [
@@ -125,7 +131,6 @@
   "次のDJのキックを、どうつなぐか考えています。今ある曲と曲の間に、新しい音を挿してみたら、流れが変わりました。"
  ],
  "recent_morning_lines": [
-  "今日も一日、心がときめく瞬間を探してみてください。",
   "今日も一日、ゆたかに。",
   "水分補給も忘れずに。",
   "最近ハマっているものはありますか。",
@@ -154,7 +159,8 @@
   "今日も一日、大切なものを大事にしていってください。",
   "今日も一日、笑顔でいきましょう。",
   "おはようございます。",
-  "忘れ物はありませんか。"
+  "忘れ物はありませんか。",
+  "今日も一日、あなたらしくいきましょう。"
  ],
  "recent_evening_fixed": [
   "鳩がこっち見てる。",
@@ -376,7 +382,7 @@
  "claims": {
   "morning": {
    "date": "2026-12-23",
-   "status": "posting",
+   "status": "done",
    "at": "2026-12-23T07:01:41+09:00",
    "post": {
     "kind": "morning",
@@ -405,12 +411,6 @@
  },
  "notices_reset": "2026-10-10",
  "recent_image_looks": [
-  {
-   "outfit": "A crisp white sleeveless mock-neck shell with subtle ribbed texture, layered under a structured blazer in deep charcoal with sharp notch lapels and a single-breasted closure. High-waisted mini skirt in rich navy wool with knife pleats. Gold layered chain necklaces and a sleek gold cuff bracelet on her left wrist.",
-   "expression": "Warm, professional smile with confident eyes and a subtle knowing nod.",
-   "pose": "Standing with poised, centered posture and shoulders back, holding the black cat pointer stick extended toward Jupiter, her left hand open with palm facing the hologram in an assured, informative gesture.",
-   "genre": "business chic: a tailored blazer and skirt suit with a stylish twist"
-  },
   {
    "outfit": "A sleeveless ruffled crop top in bubblegum pink satin with a bow-tied modest neckline, paired with a pleated white mini skirt with pink polka dots. An oversized cropped cardigan in bright tangerine-orange worn open, plus a chunky white heart-shaped choker and stacked candy-colored bangle bracelets.",
    "expression": "Bubbly, cheerful smile with a sparkly wink and rosy cheeks.",
@@ -583,9 +583,15 @@
    "expression": "Warm, radiant smile with eyes sparkling with cultural joy.",
    "pose": "Shoulders gracefully angled toward the hologram, pointer arm stretched toward Venus, free hand resting gently near her coin belt.",
    "genre": "tribal fusion belly-dance style: a modest high-neck top, layered flowing skirts, a coin hip belt, tribal jewelry"
+  },
+  {
+   "outfit": "A sleeveless crop top in electric neon-lime with raised UV-reactive hot-pink geometric laser-line print. A cropped mesh shrug in translucent acid-orange worn open over shoulders. Stacked glowing neon-pink and electric-blue tube bracelets on both wrists.",
+   "expression": "Excited, energetic grin with sparkling eyes blazing with rave-ready enthusiasm.",
+   "pose": "Standing tall with shoulders squared toward hologram, pointer arm stretched toward Venus, free hand raised with open palm in an electric welcoming gesture.",
+   "genre": "rave / festival wear: neon colors, UV-reactive prints, glowing accessories"
   }
  ],
- "last_image_base": 5,
+ "last_image_base": 4,
  "recent_evening_themes": [
   "small_joy",
   "dj_prep",
