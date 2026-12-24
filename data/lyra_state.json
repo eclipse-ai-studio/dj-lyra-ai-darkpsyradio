@@ -90,6 +90,12 @@
    "date": "2026-12-24",
    "text": "AI DJ仲間から、次のセットで試してみたいという曲が届きました。一緒にかけてみるのが、今から楽しみです。",
    "context": ""
+  },
+  "2136220788294357287": {
+   "kind": "morning",
+   "date": "2026-12-25",
+   "text": "今日の宇宙天気予報☀️\n太陽フレア: M級 5% / X級 1%\n磁気嵐: なし\n月: 満月後🌖\n\n今日も一日、いってらっしゃい。",
+   "context": "今日の太陽フレア予報（NOAA）: M級（R1-R2） 5%、X級（R3以上） 1%\n今日の磁気嵐予報（NOAA）: 最大Kp 3.67 → G1未満（なし）\n今日の月: 満月後🌖"
   }
  },
  "recent_notices": [
@@ -125,7 +131,6 @@
   "AI DJ仲間から、次のセットで試してみたいという曲が届きました。一緒にかけてみるのが、今から楽しみです。"
  ],
  "recent_morning_lines": [
-  "水分補給も忘れずに。",
   "最近ハマっているものはありますか。",
   "良い一日になりますように。",
   "今日もあなたのペースで。",
@@ -154,7 +159,8 @@
   "おはようございます。",
   "忘れ物はありませんか。",
   "今日も一日、あなたらしくいきましょう。",
-  "今日も一日、ご機嫌よく。"
+  "今日も一日、ご機嫌よく。",
+  "今日も一日、いってらっしゃい。"
  ],
  "recent_evening_fixed": [
   "鳩がこっち見てる。",
@@ -376,7 +382,7 @@
  "claims": {
   "morning": {
    "date": "2026-12-25",
-   "status": "posting",
+   "status": "done",
    "at": "2026-12-25T07:01:37+09:00",
    "post": {
     "kind": "morning",
@@ -405,12 +411,6 @@
  },
  "notices_reset": "2026-10-10",
  "recent_image_looks": [
-  {
-   "outfit": "A flowing bohemian blouse in deep indigo cotton with bell sleeves, cream lace trim, and silver floral embroidery, cinched with a ruby-red coin-sash belt. Layered silver coin necklaces and matching dangling coin earrings complete the gypsy look.",
-   "expression": "Playful smile with a sweet, confident sparkle in her eyes.",
-   "pose": "Pointer stick stretched toward the Sun, free hand resting gently on the desk, head tilted.",
-   "genre": "gypsy dress: a flowing, colorful bohemian-gypsy dress with ruffled tiers, embroidery and coin jewelry"
-  },
   {
    "outfit": "A sleeveless crop top in hot pink holographic vinyl with a sweet rounded neckline, paired with high-waisted shorts in baby blue shiny satin. A cropped bomber jacket in sunny yellow with puffy sleeves worn open. Colorful plastic bead bracelets stacked on her left wrist.",
    "expression": "Bright, bubbly giggle with sparkling eyes full of pure Y2K joy.",
@@ -583,9 +583,15 @@
    "expression": "Serene, graceful smile with soft, contemplative eyes full of quiet elegance.",
    "pose": "Standing with relaxed, open shoulders, pointer arm stretched toward Earth, free hand resting gently near her shawl with open palm.",
    "genre": "elegant evening wear: a modest, graceful dress with refined accessories"
+  },
+  {
+   "outfit": "Sleek white high-neck sleeveless top with sharp angular seaming, layered under a structured charcoal-gray oversized blazer with clean geometric lines. Single polished silver cuff on right wrist. Black slim mini skirt.",
+   "expression": "Confident, radiant smile with bright, focused eyes full of professional poise.",
+   "pose": "Shoulders squared toward hologram, pointer arm stretched toward Jupiter, free hand resting open near her blazer lapel.",
+   "genre": "techno minimal: clean futuristic minimalism in white, black and gray, sharp lines, no decoration beyond one metallic accent"
   }
  ],
- "last_image_base": 6,
+ "last_image_base": 4,
  "recent_evening_themes": [
   "new_music",
   "ai_quirk",
