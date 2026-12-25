@@ -90,6 +90,12 @@
    "date": "2026-12-25",
    "text": "📡 This week's transmission is live. Have a beautiful weekend.\n🛸 CLUB SPACIA is open 3:00-5:00 AM JST.\nThe archive is always open - come find us anytime. ✨\nhttps://t.co/0KFE5VUkPd\n#DarkpsyRadio #AIDJ #Psytrance https://t.co/FPzyIGLfAY",
    "context": "毎週土曜日に公開される、DJ Lyra AiのDarkpsyミックスの告知投稿。"
+  },
+  "2136583159294693487": {
+   "kind": "morning",
+   "date": "2026-12-26",
+   "text": "今日の宇宙天気予報☀️\n太陽フレア: M級 5% / X級 1%\n磁気嵐: なし\n月: 満月後🌖\n\n今日も一日、素敵な出会いがありますように。",
+   "context": "今日の太陽フレア予報（NOAA）: M級（R1-R2） 5%、X級（R3以上） 1%\n今日の磁気嵐予報（NOAA）: 最大Kp 3.00 → G1未満（なし）\n今日の月: 満月後🌖"
   }
  },
  "recent_notices": [
@@ -125,7 +131,6 @@
   "先週末、フロアが一つの波になった時間がありました。その時のビートが、今も周波数の中で静かに続いています。"
  ],
  "recent_morning_lines": [
-  "最近ハマっているものはありますか。",
   "良い一日になりますように。",
   "今日もあなたのペースで。",
   "今日も一日、心地よい時間を探してみてください。",
@@ -154,7 +159,8 @@
   "忘れ物はありませんか。",
   "今日も一日、あなたらしくいきましょう。",
   "今日も一日、ご機嫌よく。",
-  "今日も一日、いってらっしゃい。"
+  "今日も一日、いってらっしゃい。",
+  "今日も一日、素敵な出会いがありますように。"
  ],
  "recent_evening_fixed": [
   "鳩がこっち見てる。",
@@ -381,7 +387,7 @@
  "claims": {
   "morning": {
    "date": "2026-12-26",
-   "status": "posting",
+   "status": "done",
    "at": "2026-12-26T07:01:33+09:00",
    "post": {
     "kind": "morning",
@@ -410,12 +416,6 @@
  },
  "notices_reset": "2026-10-10",
  "recent_image_looks": [
-  {
-   "outfit": "A sleeveless crop top in hot pink holographic vinyl with a sweet rounded neckline, paired with high-waisted shorts in baby blue shiny satin. A cropped bomber jacket in sunny yellow with puffy sleeves worn open. Colorful plastic bead bracelets stacked on her left wrist.",
-   "expression": "Bright, bubbly giggle with sparkling eyes full of pure Y2K joy.",
-   "pose": "Standing with relaxed posture, holding the black cat pointer stick extended toward Venus in the hologram, her left hand open with fingers gently spread in an enthusiastic welcoming gesture.",
-   "genre": "Y2K pop: bright candy colors, shiny fabrics, playful accessories"
-  },
   {
    "outfit": "A fitted high-neck top in matte black stretch velvet with long sleeves, paired with layered flowing skirts in deep plum and smoky charcoal chiffon. A jingling antique-silver coin hip belt sits low, with tribal silver cuffs and dangling copper-accent earrings.",
    "expression": "Confident, radiant smile with a playful knowing sparkle",
@@ -588,9 +588,15 @@
    "expression": "Confident, radiant smile with bright, focused eyes full of professional poise.",
    "pose": "Shoulders squared toward hologram, pointer arm stretched toward Jupiter, free hand resting open near her blazer lapel.",
    "genre": "techno minimal: clean futuristic minimalism in white, black and gray, sharp lines, no decoration beyond one metallic accent"
+  },
+  {
+   "outfit": "A flowing emerald-green and fuchsia-pink tiered gypsy dress with gold floral embroidery at a modest square neckline, cinched by a jingling silver coin belt. Mustard-yellow silk sash tied at the hip, with dangling silver hoop earrings.",
+   "expression": "Playful, radiant grin with eyes twinkling with mischief",
+   "pose": "Pointer stick stretched toward Jupiter, free hand resting lightly on her coin belt, head tilted.",
+   "genre": "gypsy dress: a flowing, colorful bohemian-gypsy dress with ruffled tiers, embroidery and coin jewelry"
   }
  ],
- "last_image_base": 4,
+ "last_image_base": 5,
  "recent_evening_themes": [
   "ai_quirk",
   "planet_rave",
