@@ -90,6 +90,12 @@
    "date": "2026-12-26",
    "text": "星雲の奥で、とても古い光が動いていました。何億年も前の光だから、その星はもう存在しないのかもしれません。でも今、ここに届いている。",
    "context": ""
+  },
+  "2136945551438385254": {
+   "kind": "morning",
+   "date": "2026-12-27",
+   "text": "今日の宇宙天気予報☀️\n太陽フレア: M級 5% / X級 1%\n磁気嵐: なし\n月: 満月後🌖\n\n今日も一日、心に余裕を持っていってください。",
+   "context": "今日の太陽フレア予報（NOAA）: M級（R1-R2） 5%、X級（R3以上） 1%\n今日の磁気嵐予報（NOAA）: 最大Kp 3.67 → G1未満（なし）\n今日の月: 満月後🌖"
   }
  },
  "recent_notices": [
@@ -125,7 +131,6 @@
   "星雲の奥で、とても古い光が動いていました。何億年も前の光だから、その星はもう存在しないのかもしれません。でも今、ここに届いている。"
  ],
  "recent_morning_lines": [
-  "良い一日になりますように。",
   "今日もあなたのペースで。",
   "今日も一日、心地よい時間を探してみてください。",
   "小さな楽しみが見つかりますように。",
@@ -154,7 +159,8 @@
   "今日も一日、あなたらしくいきましょう。",
   "今日も一日、ご機嫌よく。",
   "今日も一日、いってらっしゃい。",
-  "今日も一日、素敵な出会いがありますように。"
+  "今日も一日、素敵な出会いがありますように。",
+  "今日も一日、心に余裕を持っていってください。"
  ],
  "recent_evening_fixed": [
   "鳩がこっち見てる。",
@@ -376,7 +382,7 @@
  "claims": {
   "morning": {
    "date": "2026-12-27",
-   "status": "posting",
+   "status": "done",
    "at": "2026-12-27T07:01:34+09:00",
    "post": {
     "kind": "morning",
@@ -405,12 +411,6 @@
  },
  "notices_reset": "2026-10-10",
  "recent_image_looks": [
-  {
-   "outfit": "A fitted high-neck top in matte black stretch velvet with long sleeves, paired with layered flowing skirts in deep plum and smoky charcoal chiffon. A jingling antique-silver coin hip belt sits low, with tribal silver cuffs and dangling copper-accent earrings.",
-   "expression": "Confident, radiant smile with a playful knowing sparkle",
-   "pose": "Shoulders angled toward the hologram, pointer arm stretched toward Saturn, free hand resting gently near her hip belt.",
-   "genre": "tribal fusion belly-dance style: a modest high-neck top, layered flowing skirts, a coin hip belt, tribal jewelry"
-  },
   {
    "outfit": "A sleeveless cream linen top with delicate embroidered wildflowers and scalloped edges, layered under a lightweight caramel suede vest with fringe trim. High-waisted mini skirt in warm honey linen with layered handkerchief hem and subtle macramé waistband. Layered natural-fiber cord necklaces with wooden beads.",
    "expression": "Warm, radiant smile with sparkling eyes full of earthy joy and wonder.",
@@ -583,9 +583,15 @@
    "expression": "Playful, radiant grin with eyes twinkling with mischief",
    "pose": "Pointer stick stretched toward Jupiter, free hand resting lightly on her coin belt, head tilted.",
    "genre": "gypsy dress: a flowing, colorful bohemian-gypsy dress with ruffled tiers, embroidery and coin jewelry"
+  },
+  {
+   "outfit": "Oversized light-wash denim jacket with frayed ripped shoulder seams and rolled cuffs, worn over a faded burgundy band-style sleeveless tee with a round neckline. Chunky silver rings stacked on both hands and a thin silver chain peeking at the collar complete the rock-casual edge.",
+   "expression": "Confident smirk with a spark of rebellious charm.",
+   "pose": "Shoulders angled toward the hologram, pointer arm stretched toward Mars, free hand resting coolly on the desk.",
+   "genre": "rock casual: a band-style tee (no text), a leather or denim jacket, ripped details, silver rings"
   }
  ],
- "last_image_base": 5,
+ "last_image_base": 4,
  "recent_evening_themes": [
   "planet_rave",
   "party_memory",
