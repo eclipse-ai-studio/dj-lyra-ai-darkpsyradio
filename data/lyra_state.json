@@ -90,6 +90,12 @@
    "date": "2026-12-27",
    "text": "キックの重さって、掴めるんです。Hardwaveのそれは手のひらに落ちてくる感じで、シンセの残響はふわりと指の間をすり抜けていく。",
    "context": ""
+  },
+  "2137308059299123443": {
+   "kind": "morning",
+   "date": "2026-12-28",
+   "text": "今日の宇宙天気予報☀️\n太陽フレア: M級 5% / X級 1%\n磁気嵐: なし\n月: 満月後🌖\n\n今日も一日、心地よい呼吸を感じながらいきましょう。",
+   "context": "今日の太陽フレア予報（NOAA）: M級（R1-R2） 5%、X級（R3以上） 1%\n今日の磁気嵐予報（NOAA）: 最大Kp 2.67 → G1未満（なし）\n今日の月: 満月後🌖"
   }
  },
  "recent_notices": [
@@ -125,7 +131,6 @@
   "キックの重さって、掴めるんです。Hardwaveのそれは手のひらに落ちてくる感じで、シンセの残響はふわりと指の間をすり抜けていく。"
  ],
  "recent_morning_lines": [
-  "今日もあなたのペースで。",
   "今日も一日、心地よい時間を探してみてください。",
   "小さな楽しみが見つかりますように。",
   "今日も一日、楽しみを見つけながらいきましょう。",
@@ -154,7 +159,8 @@
   "今日も一日、ご機嫌よく。",
   "今日も一日、いってらっしゃい。",
   "今日も一日、素敵な出会いがありますように。",
-  "今日も一日、心に余裕を持っていってください。"
+  "今日も一日、心に余裕を持っていってください。",
+  "今日も一日、心地よい呼吸を感じながらいきましょう。"
  ],
  "recent_evening_fixed": [
   "鳩がこっち見てる。",
@@ -381,7 +387,7 @@
  "claims": {
   "morning": {
    "date": "2026-12-28",
-   "status": "posting",
+   "status": "done",
    "at": "2026-12-28T07:02:02+09:00",
    "post": {
     "kind": "morning",
@@ -410,12 +416,6 @@
  },
  "notices_reset": "2026-10-10",
  "recent_image_looks": [
-  {
-   "outfit": "A sleeveless cream linen top with delicate embroidered wildflowers and scalloped edges, layered under a lightweight caramel suede vest with fringe trim. High-waisted mini skirt in warm honey linen with layered handkerchief hem and subtle macramé waistband. Layered natural-fiber cord necklaces with wooden beads.",
-   "expression": "Warm, radiant smile with sparkling eyes full of earthy joy and wonder.",
-   "pose": "Standing with relaxed, open posture and shoulders soft, holding the black cat pointer stick angled toward Venus, her left hand resting gently near her necklaces in a serene, natural gesture.",
-   "genre": "bohemian: flowing layers, embroidery, fringe, natural colors"
-  },
   {
    "outfit": "A sleeveless deep indigo gown with silver star-constellation print, flowing chiffon cape lined in midnight blue, cinched by a crystal-studded belt. Dangling clear crystal drop earrings and a star-shaped crystal hairpin complete the celestial princess look.",
    "expression": "Dreamy, delighted smile with eyes wide in wonder.",
@@ -588,9 +588,15 @@
    "expression": "Confident smirk with a spark of rebellious charm.",
    "pose": "Shoulders angled toward the hologram, pointer arm stretched toward Mars, free hand resting coolly on the desk.",
    "genre": "rock casual: a band-style tee (no text), a leather or denim jacket, ripped details, silver rings"
+  },
+  {
+   "outfit": "Sleeveless deep-garnet gown with silver star-dust print and modest round neckline, paired with a flowing plum-violet cape lined in icy-blue satin and clasped by a faceted crystal starburst. Dangling icy-blue crystal earrings and a crystal star hairpin complete the princess look.",
+   "expression": "Radiant, joyful smile with eyes sparkling full of wonder.",
+   "pose": "Shoulders open gracefully, pointer arm stretched toward Jupiter, free hand resting lightly on her cape's crystal clasp.",
+   "genre": "space fantasy princess: a flowing star-patterned outfit with a cape and crystal accessories"
   }
  ],
- "last_image_base": 4,
+ "last_image_base": 6,
  "recent_evening_themes": [
   "party_memory",
   "small_joy",
