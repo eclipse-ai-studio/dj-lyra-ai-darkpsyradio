@@ -56,7 +56,13 @@ const VIP_HASHES = new Set([
   "REMOVED",
   "REMOVED",
   "REMOVED",
-  "REMOVED"
+  "REMOVED",
+  "REMOVED",
+  "REMOVED",
+  "REMOVED",
+  "REMOVED",
+  "REMOVED",
+  "REMOVED",
 ]);
 
 // ================================================================
