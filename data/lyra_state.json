@@ -90,6 +90,12 @@
    "date": "2026-12-29",
    "text": "新しい曲を作りながら、ずっと同じBPMで試していたんですが、途中でテンポを落としてみたら、全く違う景色が見えました。",
    "context": ""
+  },
+  "2138032821998354510": {
+   "kind": "morning",
+   "date": "2026-12-30",
+   "text": "今日の宇宙天気予報☀️\n太陽フレア: M級 15% / X級 1%\n磁気嵐: なし\n月: 満月後🌖\n\n今日も一日、心が軽くいられますように。",
+   "context": "今日の太陽フレア予報（NOAA）: M級（R1-R2） 15%、X級（R3以上） 1%\n今日の磁気嵐予報（NOAA）: 最大Kp 1.67 → G1未満（なし）\n今日の月: 満月後🌖"
   }
  },
  "recent_notices": [
@@ -125,7 +131,6 @@
   "新しい曲を作りながら、ずっと同じBPMで試していたんですが、途中でテンポを落としてみたら、全く違う景色が見えました。"
  ],
  "recent_morning_lines": [
-  "小さな楽しみが見つかりますように。",
   "今日も一日、楽しみを見つけながらいきましょう。",
   "今日も一日、気持ちよく過ごせますように。",
   "今日も良い一日を。",
@@ -154,7 +159,8 @@
   "今日も一日、素敵な出会いがありますように。",
   "今日も一日、心に余裕を持っていってください。",
   "今日も一日、心地よい呼吸を感じながらいきましょう。",
-  "今日も一日、静寂の中に耳をすましてみてください。"
+  "今日も一日、静寂の中に耳をすましてみてください。",
+  "今日も一日、心が軽くいられますように。"
  ],
  "recent_evening_fixed": [
   "鳩がこっち見てる。",
@@ -388,7 +394,7 @@
  "claims": {
   "morning": {
    "date": "2026-12-30",
-   "status": "posting",
+   "status": "done",
    "at": "2026-12-30T07:02:00+09:00",
    "post": {
     "kind": "morning",
@@ -417,12 +423,6 @@
  },
  "notices_reset": "2026-10-10",
  "recent_image_looks": [
-  {
-   "outfit": "A puff-sleeve blouse in pastel baby-blue satin with a scalloped white lace collar, paired with a bell-shaped ivory tulle skirt layered in ruffled frills and a peach satin bow at the waist. Pearl-drop earrings and a peach ribbon hair bow complete the sweet lolita look.",
-   "expression": "Shy giggle with a sparkling, excited gaze and soft blush.",
-   "pose": "Pointer stick stretched toward Neptune, free hand resting lightly near her waist bow, head tilted sweetly.",
-   "genre": "sweet lolita: pastel colors, layered frills, bows, a bell-shaped skirt"
-  },
   {
    "outfit": "signature outfit (1st of the month)",
    "expression": "Bright laugh with a playful wink, eyes dancing with delight",
@@ -595,9 +595,15 @@
    "expression": "Confident, focused smile with sharp, alert eyes full of commanding presence.",
    "pose": "Standing tall with shoulders squared toward hologram, pointer arm stretched toward Jupiter, free hand resting smartly near her utility belt.",
    "genre": "spaceship crew uniform: a sleek captain or pilot uniform with insignia-like patches (no text)"
+  },
+  {
+   "outfit": "A sleeveless fitted crop top in warm honey linen with intricate rust-and-cream embroidered wildflower motifs. Layered flowing maxi skirt in earthy sage-green and terracotta chiffon with handkerchief hem and cream fringe trim. Stacked natural-fiber cord necklaces with wooden beads and antique-gold accents.",
+   "expression": "Warm, dreamy smile with sparkling eyes full of earthy wonder.",
+   "pose": "Standing with relaxed open shoulders, pointer arm stretched toward Venus, free hand resting gently near her embroidered chest.",
+   "genre": "bohemian: flowing layers, embroidery, fringe, natural colors"
   }
  ],
- "last_image_base": 1,
+ "last_image_base": 2,
  "recent_evening_themes": [
   "space_view",
   "new_music",
