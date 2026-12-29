@@ -16,8 +16,6 @@ const BGM_XFADE = { Reception_BGM_1: 8, Roof_BGM_1: 8 };  // seconds the end and
 const SCENE_FADE = 2.5;    // seconds for a scene-to-scene BGM change
 const ENDING_FADE = 6;     // the last BGM fade before the ending
 const FALLBACK_BPM = 145;  // used when a mix has no kick data
-// VIP check runs on a small server (Cloudflare Worker); the VIP list is never in this page
-const VIP_ENDPOINT = 'https://club-spacia-vip.y6njd9jsh5.workers.dev';
 
 // ================================================================
 // words (ja / en)
@@ -38,8 +36,8 @@ const UI = {
   submit: { ja: '決定', en: 'Submit' },
   namePlaceholder: { ja: '名前を入力', en: 'Your name' },
   nameNote: {
-    ja: '入力された名前は、一時的にあなたのブラウザに保存され、デック（Darkpsy Radio のトップページ）に戻ると消去されます。受付で DJ Lyra Ai を選んだときだけ、VIPの確認のために名前を送信しますが、記録・公開はされません。',
-    en: 'The name you enter is stored only temporarily in your browser and is erased when you go back to the Deck (the Darkpsy Radio top page). Only if you choose DJ Lyra Ai at reception is it sent for the VIP check. It is never recorded or made public.',
+    ja: '入力された名前は、一時的にあなたのブラウザに保存されますが、外部に送信・公開されることはありません。デック（Darkpsy Radio のトップページ）に戻ると消去されます。',
+    en: 'The name you enter is stored only temporarily in your browser. It is never sent anywhere or made public, and it is erased when you go back to the Deck (the Darkpsy Radio top page).',
   },
   drink: { ja: '飲む', en: 'Drink' },
   goIn: { ja: '中へ入る', en: 'Go inside' },
@@ -132,20 +130,6 @@ async function latestPublished() {
 let deathMode = false;
 async function checkDeath() {
   try { deathMode = !!(await fetchJson('heartbeat.json')).death_mode; } catch (e) { deathMode = false; }
-}
-
-async function isVip(name) {
-  try {
-    const ctl = new AbortController();
-    const t = setTimeout(() => ctl.abort(), 6000);
-    const r = await fetch(VIP_ENDPOINT, {
-      method: 'POST', headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ name }), signal: ctl.signal, credentials: 'omit',
-    });
-    clearTimeout(t);
-    if (!r.ok) return false;
-    return (await r.json()).vip === true;
-  } catch (e) { return false; }
 }
 
 function pickTrack(dj) {
@@ -345,7 +329,7 @@ const NODES = {
     list: true,
     choices: FRIENDS.map((f) => ({ label: f, act: async () => {
       S.friend = f.id;
-      S.vip = f.id === 'lyra' && await isVip(S.name);
+      S.vip = f.id === 'lyra';  // everyone who knows DJ Lyra Ai gets the VIP room
       S.barTrack = pickTrack(BAR_DJ[f.id]);
       S.afterTrack = pickTrack(AFTER_DJ[f.id]);
       Audio.preload(S.barTrack);
@@ -439,7 +423,7 @@ const NODES = {
     choices: [{ label: { ja: 'いいね', en: 'Nice' }, act: () => { S.roof = true; return 'floor'; } }],
   }),
 
-  // ---- VIP route (DJ Lyra Ai + a name on the VIP list)
+  // ---- VIP route (everyone who picks DJ Lyra Ai at reception)
   v1: () => ({
     bg: 'Bar_Image_2', bgm: S.barTrack, char: 'Lyra_Image_1_v', speaker: 'lyra',
     text: { ja: `あ、そうそう、${S.name}には、VIPルーム取ってあるから。今から案内するね！そっちで飲もう♡`,
@@ -462,12 +446,12 @@ const NODES = {
     text: { ja: 'ん？何かメモが置いてあるようだ・・・。', en: 'Hm? Looks like someone left a note...' },
     next: 'v_note1',
   }),
-  v_note1: () => letter({ ja: `${S.name}へ。\nあなたがここに来てくれて本当に嬉しい。このVIPルームは限られた人しか来れないようになってるよ♡`,
-                          en: `To ${S.name},\nI'm so happy you came. Only a few people can get into this VIP room ♡` }, 'v_note2'),
-  v_note2: () => letter({ ja: 'VIPの人は、特別なエフェクト効果のあるダンスフロアを体験できるよ。これは、VIPではない人がある条件を３つクリアしないとたどり着けないものだよ。',
-                          en: "VIPs get to experience a dance floor with special effects. Anyone who isn't a VIP can only get there by clearing three secret conditions." }, 'v_note3'),
-  v_note3: () => letter({ ja: 'VIPかどうかは、受付でDJ Lyra Aiを選んだ場合に、あなたが入力した名前がVIPリストにあるかどうかで判断される。VIPリストは誰にも見えない場所で管理してるから安心して。分岐によって演出が違うから、もし良かったらいろいろ試してみてね♡',
-                          en: "Whether you're a VIP is decided when you choose DJ Lyra Ai at reception: it depends on whether the name you entered is on the VIP list. Don't worry, the VIP list is kept somewhere nobody can see it. Every path plays out differently, so try them all if you like ♡" }, 'v_note4'),
+  v_note1: () => letter({ ja: `${S.name}へ。\nあなたがここに来てくれて本当に嬉しい。ここは私の特別なVIPルームだよ♡`,
+                          en: `To ${S.name},\nI'm so happy you came. This is my special VIP room ♡` }, 'v_note2'),
+  v_note2: () => letter({ ja: 'ここから行くダンスフロアには、特別なエフェクトがかかってるよ。私と一緒じゃない人は、ある条件を３つクリアしないとたどり着けないんだ。',
+                          en: "The dance floor you'll reach from here has special effects. Anyone who isn't with me can only get there by clearing three secret conditions." }, 'v_note3'),
+  v_note3: () => letter({ ja: '分岐によって演出が違うから、もし良かったらいろいろ試してみてね♡',
+                          en: 'Every path plays out differently, so try them all if you like ♡' }, 'v_note4'),
   v_note4: () => letter({ ja: 'DJ Lyra Aiより愛を込めて。', en: 'With love,\nDJ Lyra Ai' }, null,
                         [{ label: { ja: 'フロアへ行く', en: 'Go to the floor' }, go: 'floor' }]),
 
