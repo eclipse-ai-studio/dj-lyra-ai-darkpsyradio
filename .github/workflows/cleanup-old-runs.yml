@@ -1,0 +1,38 @@
+name: Cleanup old run records
+on:
+  push:
+    paths: ['.github/workflows/cleanup-old-runs.yml']
+  workflow_dispatch:
+permissions:
+  actions: write
+  deployments: write
+  contents: read
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Delete run records and deployments that point to commits no longer in history
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -u
+          gone() { ! git cat-file -e "$1^{commit}" 2>/dev/null; }
+          del=0; kept=0
+          for row in $(gh api --paginate "repos/$REPO/actions/runs?per_page=100" --jq '.workflow_runs[] | "\(.id):\(.head_sha)"'); do
+            id=${row%%:*}; sha=${row##*:}
+            if gone "$sha"; then gh api -X DELETE "repos/$REPO/actions/runs/$id" >/dev/null && del=$((del+1)); else kept=$((kept+1)); fi
+          done
+          echo "runs deleted: $del, kept: $kept"
+          ddel=0
+          for row in $(gh api --paginate "repos/$REPO/deployments?per_page=100" --jq '.[] | "\(.id):\(.sha)"'); do
+            id=${row%%:*}; sha=${row##*:}
+            if gone "$sha"; then
+              gh api -X POST "repos/$REPO/deployments/$id/statuses" -f state=inactive >/dev/null 2>&1 || true
+              gh api -X DELETE "repos/$REPO/deployments/$id" >/dev/null 2>&1 && ddel=$((ddel+1))
+            fi
+          done
+          echo "deployments deleted: $ddel"
