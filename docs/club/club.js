@@ -316,16 +316,12 @@ const NODES = {
       ? { ja: `今日は${fmtDate(S.mix.date)}のＡＭ３時（JST）です。クラブスペーシアへようこそ。チケットを確認します。`,
           en: `Today is ${fmtDate(S.mix.date)}, 3:00 AM (JST). Welcome to Club Spacia. Let me check your ticket.` }
       : { ja: 'クラブスペーシアへようこそ。チケットを確認します。', en: 'Welcome to Club Spacia. Let me check your ticket.' },
-    next: 'r1_name',
+    next: 'r1_friend',
   }),
-  r1_name: () => ({
-    bg: 'Reception_Image_1', char: 'Robot_Image_1', bgm: 'Reception_BGM_1',
-    text: { ja: '名前を入力してください', en: 'Enter your name' },
-    nameForm: true,
-  }),
+  r1_name: () => NODES.r1_friend(),  // the name step was removed (kept so old saved games still resume)
   r1_friend: () => ({
     bg: 'Reception_Image_1', char: 'Robot_Image_1', bgm: 'Reception_BGM_1', speaker: 'robot',
-    text: { ja: `${S.name}さんですね。誰か関係者でお知り合いは？`, en: `${S.name}, got it. Do you know anyone on the inside?` },
+    text: { ja: '誰か関係者でお知り合いは？', en: 'Do you know anyone on the inside?' },
     list: true,
     choices: FRIENDS.map((f) => ({ label: f, act: async () => {
       S.friend = f.id;
@@ -426,8 +422,8 @@ const NODES = {
   // ---- VIP route (everyone who picks DJ Lyra Ai at reception)
   v1: () => ({
     bg: 'Bar_Image_2', bgm: S.barTrack, char: 'Lyra_Image_1_v', speaker: 'lyra',
-    text: { ja: `あ、そうそう、${S.name}には、VIPルーム取ってあるから。今から案内するね！そっちで飲もう♡`,
-            en: `Oh, right, ${S.name}, I saved a VIP room for you. I'll take you there now! Let's drink up there ♡` },
+    text: { ja: 'あ、そうそう、あなたには、VIPルーム取ってあるから。今から案内するね！そっちで飲もう♡',
+            en: "Oh, right, I saved a VIP room for you. I'll take you there now! Let's drink up there ♡" },
     next: 'v2',
   }),
   v2: () => ({
@@ -446,8 +442,8 @@ const NODES = {
     text: { ja: 'ん？何かメモが置いてあるようだ・・・。', en: 'Hm? Looks like someone left a note...' },
     next: 'v_note1',
   }),
-  v_note1: () => letter({ ja: `${S.name}へ。\nあなたがここに来てくれて本当に嬉しい。ここは私の特別なVIPルームだよ♡`,
-                          en: `To ${S.name},\nI'm so happy you came. This is my special VIP room ♡` }, 'v_note2'),
+  v_note1: () => letter({ ja: 'あなたがここに来てくれて本当に嬉しい。ここは私の特別なVIPルームだよ♡',
+                          en: "I'm so happy you came. This is my special VIP room ♡" }, 'v_note2'),
   v_note2: () => letter({ ja: 'ここから行くダンスフロアには、特別なエフェクトがかかってるよ。私と一緒じゃない人は、ある条件を３つクリアしないとたどり着けないんだ。',
                           en: "The dance floor you'll reach from here has special effects. Anyone who isn't with me can only get there by clearing three secret conditions." }, 'v_note3'),
   v_note3: () => letter({ ja: '分岐によって演出が違うから、もし良かったらいろいろ試してみてね♡',
@@ -462,8 +458,8 @@ const NODES = {
   b4: () => {
     const base = { bg: 'Bar_Image_3', bgm: S.afterTrack, char: 'Lyra_Image_3', speaker: 'lyra' };
     if (S.friend === 'lyra') return { ...base,
-      text: { ja: `ふぅ・・・。あ、${S.name}、今日は来てくれてありがとうね♡毎週やってるからさ、また遊びにきてよね。`,
-              en: `Phew... Oh, ${S.name}, thanks for coming tonight ♡ We do this every week, so come hang out again, okay?` },
+      text: { ja: 'ふぅ・・・。あ、今日は来てくれてありがとうね♡毎週やってるからさ、また遊びにきてよね。',
+              en: 'Phew... Oh, thanks for coming tonight ♡ We do this every week, so come hang out again, okay?' },
       choices: [{ label: { ja: '楽しかった', en: 'That was fun' }, go: 'ending' }, { label: { ja: 'また来るよ', en: "I'll be back" }, go: 'ending' }] };
     if (S.friend === 'none') return { ...base,
       text: { ja: 'ふぅ・・・。あ、今日は来てくれてありがとうございます♡毎週やってるので、また遊びにきてくださいね。',
